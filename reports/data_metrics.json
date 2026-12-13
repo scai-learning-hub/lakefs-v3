@@ -1,9 +1,9 @@
 {
-  "total_rows": 80,
-  "train_rows": 64,
-  "test_rows": 16,
+  "total_rows": 2500,
+  "train_rows": 2000,
+  "test_rows": 500,
   "n_features": 10,
-  "class_balance": 0.6125,
-  "feature_mean": 0.497,
-  "feature_std": 0.2922
+  "class_balance": 0.6136,
+  "feature_mean": 0.5012,
+  "feature_std": 0.2885
 }
